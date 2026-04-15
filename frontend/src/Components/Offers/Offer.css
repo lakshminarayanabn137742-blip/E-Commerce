@@ -1,0 +1,118 @@
+.offers{
+    width: 65%;
+    height: 60vh;
+    display: flex;
+    margin: auto;
+    padding: 0px 140px;
+    margin-top: 30px;
+    padding: 0px 20px;
+    background: linear-gradient(180deg, #fde1ff 0%, #e1ffea22 60%);
+}
+.offers-left{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+}
+.offers-left h1{
+    font-size: 80px;
+    color: #171717;
+    font-weight: 600;
+    font-family: 'peoppins';
+}
+.offers-left p{
+    font-size: 22px;
+    color: #171717;
+    font-weight: 600;
+    font-family: 'peoppins';
+}
+.offers-left button{
+    width: 282px;
+    height: 70px;
+    border-radius: 35px;
+    background-color: red;
+    color: white;
+    font-size: 22px;
+    font-weight: 500;
+    font-family: 'poppins';
+    margin-top: 30px;
+    border: none;
+    cursor: pointer;
+}
+.offers-right{
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding-top: 50px;
+}
+
+
+@media(max-width:1280px){
+    .offers{
+        padding: 0px 60px;
+        margin-bottom: 120px;
+        height: 40vh;
+    }
+    .offers-left h1{
+        font-size: 30px;
+    }
+    .offers-left p{
+        font-size: 16px;
+    }
+    .offers-left button{
+        width: 160px;
+        height: 40px;
+        font-size: 16px;
+    }
+    .offers-right img{
+        width: 200px;
+
+    }
+    .offers-right{
+        padding-top: 30px;
+    }
+}
+@media(max-width:800px){
+    .offers{
+        margin-bottom: 60px;
+    }
+    .offers-left h1{
+        font-size: 22px;
+    }
+    .offers-left p{
+        font-size: 13px;
+    }
+    .offers-left button{
+        width: 140px;
+        height: 30px;
+        font-size: 12px;
+    }
+    .offers-right img{
+        width: 180px;
+
+    }
+}
+@media(max-width:500px){
+    .offers{
+        height: 25vh;
+        margin-bottom: 50px;
+    }
+    .offers-left h1{
+        font-size: 16px;
+    }
+    .offers-left p{
+        font-size: 10px;
+    }
+    .offers-left button{
+        width: 120px;
+        height: 25px;
+        font-size: 10px;
+        margin-top: 10px;
+    }
+    .offers-right img{
+        width: 120px;
+
+    }
+}
